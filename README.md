@@ -2,6 +2,8 @@
 
 경주를 찾는 외국인 관광객을 위한 게이미피케이션 여행 플래너 및 스마트 도슨트 앱 **Gyeongju-GO**의 프론트엔드 레포지토리입니다. 
 
+**웹에서 이용하기** [경주-GO 웹앱 열기](https://gyeongju-go-web.jhjang7332.workers.dev/)
+
 ---
 
 ## 🎨 주요 특징 (Key Features)
